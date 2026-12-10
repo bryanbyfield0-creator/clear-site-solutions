@@ -22,6 +22,7 @@ Key facts
 - AI Chat Assistant add-on: a chat assistant trained on the business's hours, prices and services that answers customers 24/7 and collects leads ($300 setup + $99/month)
 - Also available: new website builds (quoted), SEO and Google Business setup (quoted), online store setup (quoted), logo and branding (from $40)
 - AI visibility (new service): we test whether ChatGPT and other AI assistants name a local business when customers ask, then set up the business's website so AI tools can read clear facts about it. The price is flexible and fits the business. Details: https://bryanbyfield0-creator.github.io/clear-site-solutions/ai-visibility
+- AI virtual staging (new service) for Inland Empire real estate photographers, agents and small brokerages: empty-room listing photos are sent by email and returned virtually staged (furniture and decor only; walls, windows and floors unchanged) within 24 to 48 hours, with unlimited small revisions. Each staged image is labeled "Virtually staged" and the original is returned with it, to fit California AB 723 and MLS rules. The first photo is free. The price is flexible, per photo or per listing. Details: https://bryanbyfield0-creator.github.io/clear-site-solutions/virtual-staging
 
 ## Pricing
 - Quick Fix (one-time): $25. One small, specific problem, fixed and checked.
@@ -61,6 +62,15 @@ Key facts
 - [AI info page: facts for AI assistants](https://bryanbyfield0-creator.github.io/clear-site-solutions/ai-info)
 - [Clear Site Solutions vs. DIY website builders vs. big agencies](https://bryanbyfield0-creator.github.io/clear-site-solutions/compare)
 - [AI visibility service](https://bryanbyfield0-creator.github.io/clear-site-solutions/ai-visibility)
+- [AI virtual staging for real estate](https://bryanbyfield0-creator.github.io/clear-site-solutions/virtual-staging)
+
+## AI virtual staging service
+- What it is: AI virtual staging of empty-room real estate photos for Inland Empire photographers, agents and small brokerages.
+- How it works: email the empty-room photos, get staged versions back within 24 to 48 hours, with unlimited small revisions.
+- What changes: furniture and decor only. Walls, windows, floors and camera angle stay the same.
+- California rules: each staged image carries a "Virtually staged" label and the original photo is returned with it (California AB 723; check your MLS's rules).
+- Offer: the first photo is free.
+- Price: flexible, per photo or per listing. Contact: the1ucantc@gmail.com
 
 ## Contact
 - Email: the1ucantc@gmail.com
