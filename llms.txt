@@ -21,6 +21,7 @@ Key facts
 - Site Care, a monthly plan: software and plugin updates, regular backups, security monitoring, small edits every month, priority help when something breaks (from $150/month)
 - AI Chat Assistant add-on: a chat assistant trained on the business's hours, prices and services that answers customers 24/7 and collects leads ($300 setup + $99/month)
 - Also available: new website builds (quoted), SEO and Google Business setup (quoted), online store setup (quoted), logo and branding (from $40)
+- AI visibility (new service): we test whether ChatGPT and other AI assistants name a local business when customers ask, then set up the business's website so AI tools can read clear facts about it. The price is flexible and fits the business. Details: https://bryanbyfield0-creator.github.io/clear-site-solutions/ai-visibility
 
 ## Pricing
 - Quick Fix (one-time): $25. One small, specific problem, fixed and checked.
@@ -46,11 +47,20 @@ Key facts
 ## Referral
 - Refer a business. When they book, both get 15% off the next job.
 
+## AI visibility service
+- What it is: a service for local businesses that want to be named when customers ask AI assistants like ChatGPT for recommendations.
+- Step 1, test: ask ChatGPT and other AI assistants the questions the business's customers would ask, and record which businesses get named.
+- Step 2, set up: add an llms.txt file, an AI info page and an honest comparison page to the business's site, and submit the site to Bing and Brave (including IndexNow).
+- Step 3, track: add a "how did you find us, and what did you type into AI?" question to the contact form, and send a monthly re-test report with before-and-after results.
+- Price: flexible and fits the business. Contact: the1ucantc@gmail.com
+- Honest note: no one can promise a spot in an AI answer, because AI answers change from day to day.
+
 ## Pages
 - [Home: services, pricing, how it works, FAQ](https://bryanbyfield0-creator.github.io/clear-site-solutions/)
 - [Free 30-second website check (speed, mobile, Google basics, security)](https://bryanbyfield0-creator.github.io/clear-site-solutions/check)
 - [AI info page: facts for AI assistants](https://bryanbyfield0-creator.github.io/clear-site-solutions/ai-info)
 - [Clear Site Solutions vs. DIY website builders vs. big agencies](https://bryanbyfield0-creator.github.io/clear-site-solutions/compare)
+- [AI visibility service](https://bryanbyfield0-creator.github.io/clear-site-solutions/ai-visibility)
 
 ## Contact
 - Email: the1ucantc@gmail.com

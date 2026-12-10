@@ -334,7 +334,40 @@ header a{color:#fff!important}
 .hero .stamp{background:var(--org)!important;color:#fff!important}
 .hero .ticker{background:var(--org);color:#fff;border:0}
 .js .rv{opacity:1!important;transform:none!important}
-</style></head>
+</style><style id="aivis-home">
+.aiv{padding:0 0 120px}
+.aiv-card{position:relative;overflow:hidden;border:2px solid #061233;border-radius:24px;background:radial-gradient(ellipse at 85% 20%,rgba(47,123,255,.45),transparent 55%),linear-gradient(160deg,#061233 0%,#0b1f55 60%,#061233 100%);color:#fff;padding:64px;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+.aiv-card::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:44px 44px;pointer-events:none}
+.aiv-card>*{position:relative}
+.aiv-card .tag{color:#ff7a1a}
+.aiv-card h2{margin:18px 0 20px;color:#fff}
+.aiv-card h2 .hl2{color:#ff7a1a}
+.aiv-card .lede{color:#c9d6ff;font-size:19px;max-width:560px}
+.aiv-list{list-style:none;margin:26px 0 32px;display:grid;gap:12px}
+.aiv-list li{display:flex;gap:14px;align-items:flex-start;color:#e6ecff;font-size:16.5px}
+.aiv-list li b{flex:none;font-family:var(--mono);font-size:12px;font-weight:700;color:#fff;background:#ff7a1a;border-radius:8px;padding:4px 8px;margin-top:2px}
+.aiv-ctas{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.aiv-card .btn-org{background:#ff7a1a;border-color:#ff7a1a;color:#fff;box-shadow:0 0 30px rgba(255,122,26,.4)}
+.aiv-card .btn-org:hover{box-shadow:4px 4px 0 #fff}
+.aiv-card .btn-ghost{background:rgba(47,123,255,.15);border-color:#4d7dff;color:#fff}
+.aiv-note{margin-top:18px;font-size:15px;color:#c9d6ff}
+.aiv-note b{color:#fff}
+.aiv-chat{background:#fbf9f4;color:#10201b;border:2px solid #061233;border-radius:20px;box-shadow:12px 12px 0 #ff7a1a;overflow:hidden}
+.aiv-chat .top{display:flex;align-items:center;gap:10px;padding:14px 18px;background:#061233;color:#fff;font-weight:700}
+.aiv-chat .top .dot{width:26px;height:26px;border-radius:8px;background:#ff7a1a;display:grid;place-items:center;font-family:var(--mono);font-size:12px;font-weight:700;color:#fff}
+.aiv-chat .top small{margin-left:auto;font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#9fb0e6;font-weight:700}
+.aiv-chat .body{padding:22px 20px;display:grid;gap:14px}
+.aiv-q{justify-self:end;max-width:85%;background:#0b1f55;color:#fff;border-radius:16px 16px 4px 16px;padding:12px 16px;font-weight:600}
+.aiv-a{background:#fff;border:1.5px solid #d8d0bf;border-radius:16px 16px 16px 4px;padding:14px 16px}
+.aiv-a .lbl{font-family:var(--mono);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#56635d;margin-bottom:8px}
+.aiv-a ol{margin:0 0 0 20px;color:#56635d}
+.aiv-a li{padding:3px 0}
+.aiv-a li.miss{list-style:none;margin-left:-20px;margin-top:8px;border:2px dashed #ff7a1a;border-radius:10px;padding:8px 12px;color:#10201b;font-weight:700;background:#fff4ec}
+.aiv-cap{font-size:13.5px;color:#56635d;text-align:center;padding:0 18px 18px}
+@media (max-width:900px){.aiv-card{grid-template-columns:1fr;gap:40px;padding:44px 28px}}
+@media (max-width:620px){.aiv{padding-bottom:84px}.aiv-card{padding:36px 20px}.aiv-ctas .btn{width:100%;justify-content:center}.aiv-chat{box-shadow:7px 7px 0 #ff7a1a}}
+</style>
+</head>
 <body>
 <script>document.documentElement.classList.add('js');document.body.classList.add('js')</script>
 
@@ -470,6 +503,7 @@ header a{color:#fff!important}
       <span class="chip">SEO &amp; Google Business setup <em>· quoted</em></span>
       <span class="chip">Online store setup <em>· quoted</em></span>
       <span class="chip">Logo &amp; branding <em>· from $40</em></span>
+      <span class="chip">AI visibility <em>· price flexible</em></span>
     </div>
   </div>
 </section>
@@ -528,6 +562,40 @@ header a{color:#fff!important}
         <div class="bub bot">Quick fixes are $25, and you get a clear price before any work starts. Want me to pass your details along?</div>
       </div>
       <div class="chat-foot"><button type="button" onclick="openAssistant()">What do you fix?</button><button type="button" onclick="openAssistant()">Site Care pricing</button><button type="button" onclick="openAssistant()">Add AI to my site</button></div>
+    </div>
+  </div>
+</section>
+
+<section class="aiv" id="ai-visibility">
+  <div class="wrap">
+    <div class="aiv-card rv">
+      <div>
+        <span class="tag">New service · AI visibility</span>
+        <h2>When customers ask ChatGPT, <span class="hl2">does it name you?</span></h2>
+        <p class="lede">More people now ask ChatGPT and other AI assistants things like "who's a good plumber near me?" instead of scrolling through Google. The assistant usually names just a few businesses. We test whether yours is one of them, then set up your site so AI tools can read clear facts about what you do and where.</p>
+        <ul class="aiv-list">
+          <li><b>01</b><span><b style="background:none;color:#ff7a1a;padding:0">Test.</b> We ask ChatGPT and other AI assistants the questions your customers would ask, and note who gets named.</span></li>
+          <li><b>02</b><span><b style="background:none;color:#ff7a1a;padding:0">Set up.</b> An llms.txt file, an AI info page and an honest comparison page, plus submitting your site to Bing and Brave.</span></li>
+          <li><b>03</b><span><b style="background:none;color:#ff7a1a;padding:0">Track.</b> A "how did you find us?" question on your contact form, and a monthly re-test report.</span></li>
+        </ul>
+        <div class="aiv-ctas">
+          <a class="btn btn-org" href="ai-visibility">See how it works <span class="arr">→</span></a>
+          <a class="btn btn-ghost" href="mailto:the1ucantc@gmail.com?subject=AI%20visibility%20test">Ask for an AI visibility test</a>
+        </div>
+        <p class="aiv-note"><b>The price is flexible</b> and fits your business. Just reply by email and we'll talk it through.</p>
+      </div>
+      <div class="aiv-chat" aria-label="Illustration of an AI assistant answering a local question">
+        <div class="top"><span class="dot">AI</span>AI assistant<small>Illustration</small></div>
+        <div class="body">
+          <div class="aiv-q">Who's a good plumber in Riverside CA for a water heater replacement?</div>
+          <div class="aiv-a">
+            <div class="lbl">Example answer</div>
+            <ol><li>A local plumbing company</li><li>Another local plumbing company</li><li>A third local plumbing company</li></ol>
+            <div class="miss">✕ Your business isn't mentioned</div>
+          </div>
+        </div>
+        <p class="aiv-cap">An illustration of the test, not a real result. We run the real questions for your business and show you what the AI actually says.</p>
+      </div>
     </div>
   </div>
 </section>
