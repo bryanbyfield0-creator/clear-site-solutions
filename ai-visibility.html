@@ -273,6 +273,9 @@ footer{padding:40px 0 56px;font-size:14.5px;color:var(--muted)}
 .pricenote{display:inline-flex;align-items:center;gap:10px;margin-top:26px;font-weight:700;padding:12px 18px;border-radius:999px;border:2px solid #ff7a1a;background:rgba(255,122,26,.14);color:#fff}
 @media (max-width:900px){.svc-hero-grid,.example{grid-template-columns:1fr}.setup{grid-template-columns:1fr 1fr}}
 @media (max-width:620px){.setup{grid-template-columns:1fr}.example{padding:30px 22px;gap:20px}.hero-ctas .btn{width:100%;justify-content:center}.aiv-chat{box-shadow:7px 7px 0 #ff7a1a}}
+.steps.steps3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:1000px){.steps.steps3{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){.steps.steps3{grid-template-columns:1fr}.steps.steps3 .step,.steps.steps3 .step + .step{border-left:0;border-top:1px solid var(--line);padding-left:0}.steps.steps3 .step:first-child{border-top:0}}
 </style>
 </head>
 <body>
@@ -330,7 +333,7 @@ footer{padding:40px 0 56px;font-size:14.5px;color:var(--muted)}
 <section class="block" id="how">
   <div class="wrap">
     <div class="sec-head"><span class="tag">How it works</span><h2>Test it, fix it, check it again.</h2><p>Three simple steps. Everything happens by email, so there's no phone tag.</p></div>
-    <div class="steps" style="grid-template-columns:repeat(3,1fr)">
+    <div class="steps steps3">
       <div class="step"><div class="big">01</div><h3>We test</h3><p>We write a few questions your customers would type into ChatGPT, like "who's a good plumber in Riverside CA for a water heater?" Then we ask ChatGPT and other AI assistants and save what they say, including which businesses get named.</p></div>
       <div class="step"><div class="big">02</div><h3>We set up your site</h3><p>If you're not named, we add clear, plain facts about your business to your website so AI tools can read them, and we submit your site to the search engines those tools lean on.</p></div>
       <div class="step"><div class="big">03</div><h3>We re-test every month</h3><p>Each month we run the same questions again and send you a before-and-after report, so you can see what changed.</p></div>
