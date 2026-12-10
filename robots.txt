@@ -1,6 +1,10 @@
 User-agent: *
 Allow: /
 
+# Private client reports
+Disallow: /clear-site-solutions/r/
+Disallow: /r/
+
 # AI crawlers and assistants are welcome
 User-agent: GPTBot
 User-agent: OAI-SearchBot
@@ -16,5 +20,10 @@ User-agent: Applebot-Extended
 User-agent: Bingbot
 User-agent: CCBot
 Allow: /
+
+# Private client reports
+Disallow: /clear-site-solutions/r/
+Disallow: /r/
+
 
 Sitemap: https://bryanbyfield0-creator.github.io/clear-site-solutions/sitemap.xml
