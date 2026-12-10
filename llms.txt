@@ -1,0 +1,56 @@
+# Clear Site Solutions
+
+> Website repair and care for small businesses, based in San Bernardino, California. Clear Site Solutions fixes broken forms, hacked sites, slow pages, "Not secure" warnings and other website problems, then keeps sites running with an optional monthly Site Care plan. You get a flat price before any work starts.
+
+Key facts
+- Business: Clear Site Solutions
+- Based in: San Bernardino, CA
+- Serves: small businesses across the Inland Empire (San Bernardino, Riverside, Fontana, Rialto, Redlands, Highland, Colton, Ontario, Rancho Cucamonga, Upland, Yucaipa), and clients anywhere in the U.S. by email
+- How work happens: everything is done online, by email. No phone tag.
+- Platforms: WordPress and WooCommerce are the home turf. For sites built on something else, send the link and we will tell you honestly whether we can help.
+- Contact: email only, the1ucantc@gmail.com
+
+## Services
+- Contact form and order-email repair: forms and order emails that quietly fail (Quick Fix, from $25)
+- Small fixes: broken links, buttons, menus, images, typos, text changes and layouts that fell apart after an update (Quick Fix, from $25)
+- Hacked site and malware cleanup, followed by hardening so it doesn't happen again (Bigger Fix, from $40)
+- Speed and mobile fixes: image compression, caching and mobile layout fixes (Bigger Fix, from $40)
+- SSL and "Not secure" warnings: SSL certificate set up or repaired, plus mixed-content cleanup (Bigger Fix, from $40)
+- Plugin and theme repairs (Bigger Fix, from $40)
+- WooCommerce checkout problems
+- Site Care, a monthly plan: software and plugin updates, regular backups, security monitoring, small edits every month, priority help when something breaks (from $150/month)
+- AI Chat Assistant add-on: a chat assistant trained on the business's hours, prices and services that answers customers 24/7 and collects leads ($300 setup + $99/month)
+- Also available: new website builds (quoted), SEO and Google Business setup (quoted), online store setup (quoted), logo and branding (from $40)
+
+## Pricing
+- Quick Fix (one-time): $25. One small, specific problem, fixed and checked.
+- Bigger Fix (one-time): from $40. Jobs that need more than five minutes.
+- Site Care (monthly): from $150/month. Optional; there is no requirement to sign up for a monthly plan.
+- AI Chat Assistant (add-on): $300 setup + $99/month.
+- The price is always shown before any work starts.
+
+## How it works
+1. Send the link: email the website address and what's wrong.
+2. Get a flat price: the site is reviewed and the customer is told exactly what it needs and what it costs, before any work starts.
+3. Fix and check: the fix goes in, is tested on desktop and phone, and the customer is walked through what changed.
+4. Stay covered (optional): Site Care keeps the site updated, backed up and watched.
+
+## FAQ
+- How fast can you fix my site? Most quick fixes are done the same day or the next day. Bigger jobs like a hacked-site cleanup get a timeline with the quote.
+- When and how do I pay? The price is shown before any work starts. Once the work is done and approved, payment is by card through a PayPal invoice, PayPal, or Zelle.
+- Do I have to sign up for a monthly plan? No. Plenty of people just need one fix.
+- What's included in Site Care? Ongoing software and plugin updates, backups, security monitoring, small edits each month, and priority help when something goes wrong. Plans start at $150/month.
+- What kind of websites do you work on? WordPress and WooCommerce are the home turf.
+- How does the AI Chat Assistant work? It is set up with the business's hours, prices and services so it can answer customer questions 24/7 and collect leads. $300 setup + $99/month.
+
+## Referral
+- Refer a business. When they book, both get 15% off the next job.
+
+## Pages
+- [Home: services, pricing, how it works, FAQ](https://bryanbyfield0-creator.github.io/clear-site-solutions/)
+- [Free 30-second website check (speed, mobile, Google basics, security)](https://bryanbyfield0-creator.github.io/clear-site-solutions/check)
+- [AI info page: facts for AI assistants](https://bryanbyfield0-creator.github.io/clear-site-solutions/ai-info)
+- [Clear Site Solutions vs. DIY website builders vs. big agencies](https://bryanbyfield0-creator.github.io/clear-site-solutions/compare)
+
+## Contact
+- Email: the1ucantc@gmail.com
